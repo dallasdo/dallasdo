@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=dallasdo&show_icons=true&theme=radical)
+![Dallas' GitHub stats](https://github-readme-stats.vercel.app/api?username=dallasdo&show_icons=true&theme=radical)
 [![Languages&Frameworks](https://skillicons.dev/icons?i=python,java,sqlite,c,js,html,css,ts,tailwind,react,fastapi,nextjs,nodejs,)](https://skillicons.dev)
 [![Tools&Libraries](https://skillicons.dev/icons?i=linux,git,bash,docker,kubernetes,django,mysql,rabbitmq,selenium,tensorflow,vim,aws,azure,)](https://skillicons.dev)
 
